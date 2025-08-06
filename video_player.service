@@ -1,0 +1,12 @@
+[Unit]
+Description=Video Player Service
+After=graphical.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/rpi-phidgets-video-player
+ExecStart=/usr/bin/python3 /home/pi/rpi-phidgets-video-player/main.py
+Restart=always
+
+[Install]
+WantedBy=graphical.target
